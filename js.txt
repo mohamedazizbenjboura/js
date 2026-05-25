@@ -1,0 +1,20 @@
+FICHE PROJET – Technolgies FrontEnd (JavaScript)
+Ce projet vise à mettre en pratique les notions fondamentales du développement web côté client, 
+notamment la manipulation du DOM, l'utilisation de JavaScript pour interagir avec les éléments HTML,
+ la récupération de données en AJAX, et la persistance via les mécanismes de Web Storage (localStorage / sessionStorage).
+Gérer des données locales à l’aide de localStorage et sessionStorage
+Je tiens à vous informer que la validation du projet JavaScript aura lieu la semaine prochaine.
+Vous êtes invités à préparer vos projets en veillant particulièrement aux éléments suivants :
+
+-La maîtrise de la manipulation du DOM ;
+-La gestion des événements ;
+-L'utilisation des structures de données JavaScript ;
+-Lorganisation et la modularité du code ;
+-La validation et le contrôle des données ;
+-L’utilisation du Web Storage (localStorage / sessionStorage/IndexedDB) ;
+-La communication avec des services externes via fetch() et les API REST ;
+-La récupération et l’exploitation de données provenant d’URL externes ;
+la gestion asynchrone (Promise, async/await).
+
+Par ailleurs, la majorité de la note sera attribuée aux questions portant sur le code source et sur la maîtrise réelle du projet. Vous devez donc être capables d’expliquer clairement le fonctionnement de leur application,  ainsi que l’ensemble du code développé.
+
